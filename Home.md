@@ -6,18 +6,21 @@ c言語で、オブジェクト指向風に作成しています。
 ## 基本機能 ##
 * init:  
     JNI(Java Native Interface)の初期化
-
 * classStaticMethodCall:  
     スタティックメゾッドを実行
-
 * getInstance:  
     クラスのインスタンスを生成
-
 * classObjectMethodCall:  
     インスタンスに対するメゾッドを実行
-
 * end:  
     JNIの終了
+## 拡張 ##
+* SetClasPath  
+  ClasPath設定  
+* SetSysProp  
+  Systemプロパティ設定  
+* GetSysProp  
+  Systemプロパティ取得
 
 # パラメータおよび戻り値 #
 ## パラメータ ##
