@@ -1,4 +1,3 @@
-Welcome to the libproxyjni wiki!
 # 概要 #
 c言語からJNI(Java Native Interface)を利用して、Javapログラム中のメゾットを呼び出すインターフェースを提供です。
 c言語で、オブジェクト指向風に作成しています。
