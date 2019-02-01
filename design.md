@@ -2,7 +2,13 @@ libproxyjni
 ===========
 
 ## アクティビティ図 ##
+### 基本機能 ###
 ![activuty](https://github.com/siranovel/libproxyjni/blob/master/images/actProxyJNI.jpg)  
+
+### 拡張 ###
+|アクティビティ図|アクティビティ図|
+|-----|-----|
+|![activuty](https://github.com/siranovel/libproxyjni/blob/master/images/actSysProp.jpg)|![activuty](https://github.com/siranovel/libproxyjni/blob/master/images/actSetClassPath.jpg)|
 
 ## クラス図 ##
 ![class](https://github.com/siranovel/libproxyjni/blob/master/images/pkgProxyJNI.jpg)  
