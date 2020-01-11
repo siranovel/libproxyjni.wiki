@@ -3,7 +3,7 @@ libproxyjni
 
 ## アクティビティ図 ##
 ### 基本機能 ###
-![activuty](https://github.com/siranovel/libproxyjni/blob/master/images/actProxyJNI.jpg)  
+![activuty](https://github.com/siranovel/libproxyjni/blob/master/images/actProxyJNIMethod.jpg)  
 
 ### 拡張 ###
 |アクティビティ図|アクティビティ図|
